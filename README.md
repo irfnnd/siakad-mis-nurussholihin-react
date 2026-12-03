@@ -22,17 +22,34 @@ Sistem Informasi Akademik (SIA) untuk membantu MIS Nurush Sholihin mengelola dat
 
 ### Modul lainnya
 
-| Modul | Screenshot |
-| --- | --- |
-| Absensi siswa | [Lihat screenshot](docs/screenshots/absensi.png) |
-| Data siswa | [Lihat screenshot](docs/screenshots/siswa.png) |
-| Data pegawai | [Lihat screenshot](docs/screenshots/pegawai.png) |
-| Data kelas | [Lihat screenshot](docs/screenshots/kelas.png) |
-| Mata pelajaran | [Lihat screenshot](docs/screenshots/mapel.png) |
-| Tahun dan semester | [Lihat screenshot](docs/screenshots/tahun-semester.png) |
-| Jadwal pelajaran | [Lihat screenshot](docs/screenshots/jadwal.png) |
-| Buat jadwal | [Lihat screenshot](docs/screenshots/jadwal-generate.png) |
-| Manajemen pengguna | [Lihat screenshot](docs/screenshots/user.png) |
+#### Absensi siswa
+
+![Halaman absensi siswa](docs/screenshots/absensi.png)
+
+#### Data siswa dan pegawai
+
+<p align="center">
+  <img src="docs/screenshots/siswa.png" alt="Halaman data siswa" width="49%" />
+  <img src="docs/screenshots/pegawai.png" alt="Halaman data pegawai" width="49%" />
+</p>
+
+#### Kurikulum
+
+<p align="center">
+  <img src="docs/screenshots/kelas.png" alt="Halaman data kelas" width="49%" />
+  <img src="docs/screenshots/mapel.png" alt="Halaman mata pelajaran" width="49%" />
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/tahun-semester.png" alt="Halaman tahun ajaran dan semester" width="49%" />
+  <img src="docs/screenshots/jadwal.png" alt="Halaman jadwal pelajaran" width="49%" />
+</p>
+
+![Proses pembuatan jadwal](docs/screenshots/jadwal-generate.png)
+
+#### Manajemen pengguna
+
+![Halaman manajemen pengguna](docs/screenshots/user.png)
 
 > Screenshot dashboard menampilkan kondisi tanpa data API. Screenshot modul lain menggunakan data contoh.
 
