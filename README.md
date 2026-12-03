@@ -20,6 +20,8 @@ Sistem Informasi Akademik (SIA) untuk membantu MIS Nurush Sholihin mengelola dat
   <img src="docs/screenshots/rapor.png" alt="Halaman rapor siswa" width="49%" />
 </p>
 
+![Proses pembuatan jadwal](docs/screenshots/rapor-generate.png)
+
 ### Modul lainnya
 
 #### Absensi siswa
