@@ -739,7 +739,7 @@ const HalamanNilaiSiswa = () => {
       {/* HEADER & FILTER */}
       <Card sx={{ mb: 1, p: 2 }}>
         <Grid container spacing={2} alignItems="center">
-          <Grid sx={{xs: 6, sm: 3}}>
+          <Grid size={{ xs: 6, sm: 3, md: 2.5 }}>
             <FormControl fullWidth size="small">
               <InputLabel>Tahun Ajaran</InputLabel>
               <Select value={selectedTahun} onChange={(e) => setSelectedTahun(e.target.value)} label="Tahun Ajaran">
@@ -747,7 +747,7 @@ const HalamanNilaiSiswa = () => {
               </Select>
             </FormControl>
           </Grid>
-          <Grid sx={{xs: 6, sm: 3}}>
+          <Grid size={{ xs: 6, sm: 3, md: 2.5 }}>
             <FormControl fullWidth size="small">
               <InputLabel>Semester</InputLabel>
               <Select value={selectedSemester} onChange={(e) => setSelectedSemester(e.target.value)} label="Semester">
@@ -755,7 +755,7 @@ const HalamanNilaiSiswa = () => {
               </Select>
             </FormControl>
           </Grid>
-          <Grid sx={{xs: 6, sm: 3}}>
+          <Grid size={{ xs: 6, sm: 3, md: 2.5 }}>
             <FormControl fullWidth size="small">
                 <InputLabel>Pilih Kelas</InputLabel>
                 <Select value={selectedKelas} label="Pilih Kelas" onChange={(e) => setSelectedKelas(e.target.value)}>
@@ -763,7 +763,7 @@ const HalamanNilaiSiswa = () => {
                 </Select>
             </FormControl>
           </Grid>
-          <Grid sx={{xs: 6, sm: 3}}>
+          <Grid size={{ xs: 6, sm: 3, md:2.5 }}>
             <FormControl fullWidth size="small">
               <InputLabel>Mata Pelajaran</InputLabel>
               <Select value={selectedMapel} onChange={(e) => setSelectedMapel(e.target.value)} label="Mata Pelajaran">
@@ -771,7 +771,7 @@ const HalamanNilaiSiswa = () => {
               </Select>
             </FormControl>
           </Grid>
-          <Grid sx={{xs: 12, sm: 3, display: 'flex', justifyContent: 'flex-end' }}>
+          <Grid size={{ xs: 12, sm: 2 }} sx={{ display: 'flex', justifyContent: 'flex-end' }}>
             <Button variant="contained" startIcon={<PageviewIcon />} onClick={handleTampilkan} disabled={loading}>
               {loading ? '...' : 'Tampilkan'}
             </Button>
@@ -799,19 +799,19 @@ const HalamanNilaiSiswa = () => {
                         Konfigurasi Bobot (Pengetahuan)
                     </Typography>
                     <Grid container spacing={2} alignItems="center">
-                        <Grid item xs={2}>
+                        <Grid size={2}>
                             <TextField label="Harian %" type="number" size="small" fullWidth value={bobot.bobot_harian} onChange={(e) => setBobot({...bobot, bobot_harian: e.target.value})} />
                         </Grid>
-                        <Grid item xs={2}>
+                        <Grid size={2}>
                             <TextField label="PTS %" type="number" size="small" fullWidth value={bobot.bobot_pts} onChange={(e) => setBobot({...bobot, bobot_pts: e.target.value})} />
                         </Grid>
-                        <Grid item xs={2}>
+                        <Grid size={2}>
                             <TextField label="PAS %" type="number" size="small" fullWidth value={bobot.bobot_pas} onChange={(e) => setBobot({...bobot, bobot_pas: e.target.value})} />
                         </Grid>
-                        <Grid item xs={2}>
+                        <Grid size={2}>
                              <Button variant="contained" size="small" onClick={handleSimpanBobot} disabled={bobotError}>Simpan</Button>
                         </Grid>
-                        <Grid item xs={4}>
+                        <Grid size={4}>
                              <Typography color={bobotError ? 'error' : 'success'} variant="caption">Total: {totalBobot}% {bobotError && '(Wajib 100%)'}</Typography>
                         </Grid>
                     </Grid>
